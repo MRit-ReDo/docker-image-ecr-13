@@ -1,0 +1,1 @@
+[![Build and Push Docker Image to ECR](https://github.com/MRit-ReDo/docker-image-ecr-13/actions/workflows/ecr-build-push.yml/badge.svg)](https://github.com/MRit-ReDo/docker-image-ecr-13/actions/workflows/ecr-build-push.yml)
