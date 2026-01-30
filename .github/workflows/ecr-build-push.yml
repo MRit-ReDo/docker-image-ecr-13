@@ -49,29 +49,10 @@ jobs:
 
 
     - name: Build Docker image
-
-      run: |
-
-        docker build -t docker-image-ecr-shambhavi-13 .
-
-
+      run: docker build -t docker-image-ecr-shambhavi-13:latest .
 
     - name: Tag Docker image
-
-      run: |
-
-        docker tag docker-image-ecr-shambhavi-13:latest \
-
-        ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/docker-image-ecr-shambhavi-13:latest
-
-
+      run: docker tag docker-image-ecr-shambhavi-13:latest ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/docker-image-ecr-shambhavi-13:latest
 
     - name: Push image to ECR
-
-      run: |
-
-        docker push \
-
-        ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/docker-image-ecr-shambhavi-13:latest
-
-
+      run: docker push ${{ secrets.AWS_ACCOUNT_ID }}.dkr.ecr.${{ secrets.AWS_REGION }}.amazonaws.com/docker-image-ecr-shambhavi-13:latest
